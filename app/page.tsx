@@ -324,7 +324,7 @@ export default function Portfolio() {
             </motion.div>
             <motion.div className="lg:w-1/2 flex justify-center lg:justify-end" initial={{ opacity: 0, x: 50 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.4 }}>
               <div className="w-72 h-72 md:w-80 md:h-80 bg-gradient-to-br from-indigo-400 to-blue-500 rounded-full overflow-hidden shadow-xl border-2 border-white/10">
-                <img src="/sc8.jpeg" alt="Huzaifa Ali" className="w-full h-full object-cover" />
+                <img src="/profile.jpg" alt="Huzaifa Ali" className="w-full h-full object-cover" />
               </div>
             </motion.div>
           </div>
@@ -354,7 +354,7 @@ export default function Portfolio() {
                 <div className="bg-white dark:bg-gray-800 rounded-xl shadow-md p-8 w-full max-w-md">
                   <div className="flex flex-col items-center text-center mb-8">
                     <img
-                      src="/sc8.Jpeg"
+                      src="/profile.jpg"
                       alt="Huzaifa Ali"
                       className="w-32 h-32 rounded-xl object-cover shadow-md mb-4"
                     />
