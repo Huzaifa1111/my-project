@@ -86,7 +86,7 @@ const PROJECTS = [
   {
     title: "Query App",
     description: "A responsive Next.js application styled with Flowbite UI for managing and resolving queries efficiently with a clean user interface.",
-    image: "/query.JPEG",
+    image: "/query.jpeg",
     link: "#",
     tech: "Next.js + Flowbite UI + lucide-react"
   },
@@ -324,7 +324,7 @@ export default function Portfolio() {
             </motion.div>
             <motion.div className="lg:w-1/2 flex justify-center lg:justify-end" initial={{ opacity: 0, x: 50 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.4 }}>
               <div className="w-72 h-72 md:w-80 md:h-80 bg-gradient-to-br from-indigo-400 to-blue-500 rounded-full overflow-hidden shadow-xl border-2 border-white/10">
-                <img src="/sc8.Jpeg" alt="Huzaifa Ali" className="w-full h-full object-cover" />
+                <img src="/sc8.jpeg" alt="Huzaifa Ali" className="w-full h-full object-cover" />
               </div>
             </motion.div>
           </div>
