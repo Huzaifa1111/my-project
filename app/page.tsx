@@ -37,7 +37,7 @@ const PROJECTS = [
   {
     title: "Offline sanetory Store Desktop App",
     description: "A comprehensive sanitary store management system designed to operate offline .",
-    image: "/sa1.PNG",
+    image: "/sa1.png",
     link: "#",
     tech: "Electronjs + tailwindcss localstorage + sqlite WASM 3"
   },
@@ -58,7 +58,7 @@ const PROJECTS = [
   {
     title: "Cloth Manager PWA",
     description: "Cloth manager PWA for Stock, Orders, Expenses and Profit calculation and Loans tracking. This app is made for cloth shops.",
-    image: "/cl1.PNG",
+    image: "/cl1.png",
     link: "https://cloth-manager-brown.vercel.app",
     tech: "Nextjs + Tailwindcss +  PWA"
   },
